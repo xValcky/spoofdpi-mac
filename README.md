@@ -1,3 +1,6 @@
+sudo ./spoofdpi --desync-tls-fake-preflight 1 --desync-tls-fake-bad-md5sig
+
+
 # spoofdpi-mac
 
 Подбор настроек SpoofDPI 1.8.1 на macOS (Apple Silicon).
