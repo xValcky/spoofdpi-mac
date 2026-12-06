@@ -23,3 +23,7 @@ cd ~/Downloads/spoofdpi_1.8.1_darwin_arm64
 №№ ещё версия
 
 ./spoofdpi --desync-tls-split-mode chunk:1 --desync-tls-disorder
+
+
+
+sudo ./spoofdpi livetest --host www.youtube.com --host i.ytimg.com --host discord.com --repeat 3 --add "--desync-tls-fake-preflight 1" --add "--desync-tls-fake-preflight 1 --desync-tls-fake-bad-md5sig" --add "--desync-tls-fake-preflight 1 --desync-tls-split-mode chunk:1 --desync-tls-disorder" --add "--desync-tls-fake-preflight 2 --desync-tls-split-mode chunk:1 --desync-tls-disorder"
