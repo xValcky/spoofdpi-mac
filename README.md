@@ -18,3 +18,8 @@ cd ~/Downloads/spoofdpi_1.8.1_darwin_arm64
 ```
 
 Прокси в настройках сети (HTTP и HTTPS): 127.0.0.1, порт 8080.
+
+
+№№ ещё версия
+
+./spoofdpi --desync-tls-split-mode chunk:1 --desync-tls-disorder
